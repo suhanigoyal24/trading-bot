@@ -7,3 +7,13 @@
 2026-06-09 11:40:26 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1780985426646}
 2026-06-09 11:40:27 | ERROR    | bot.client | HTTP error 401: {'code': -2014, 'msg': 'API-key format invalid.'}
 2026-06-09 11:40:27 | ERROR    | cli | Order failed: API error 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-09 11:48:13 | DEBUG    | bot.validators | Symbol validated: BTCUSDT
+2026-06-09 11:48:13 | DEBUG    | bot.validators | Side validated: SELL
+2026-06-09 11:48:13 | DEBUG    | bot.validators | Order type validated: LIMIT
+2026-06-09 11:48:13 | DEBUG    | bot.validators | Quantity validated: 0.001
+2026-06-09 11:48:13 | DEBUG    | bot.validators | Price validated: 110000.0
+2026-06-09 11:48:13 | INFO     | bot.client | BinanceClient initialised (testnet)
+2026-06-09 11:48:13 | INFO     | bot.orders | Placing LIMIT order | SELL 0.001 BTCUSDT @ 110000.0
+2026-06-09 11:48:13 | DEBUG    | bot.client | REQUEST  POST https://testnet.binancefuture.com/fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 110000.0, 'timeInForce': 'GTC', 'timestamp': 1780985893978}
+2026-06-09 11:48:14 | ERROR    | bot.client | HTTP error 401: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-06-09 11:48:14 | ERROR    | cli | Order failed: API error 401: {'code': -2014, 'msg': 'API-key format invalid.'}
